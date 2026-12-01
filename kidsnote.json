@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T18:00:00+09:00",
-  "date": "2026-11-30",
-  "dateLabel": "11월 30일(월)",
+  "updatedAt": "2026-12-01T18:00:00+09:00",
+  "date": "2026-12-01",
+  "dateLabel": "12월 1일(화)",
   "kidsnote": [
     {
       "id": "kn_poly_books",
@@ -24,10 +24,10 @@
       "scope": "weekend"
     }
   ],
-  "note": "내일(12/1 화) 제출물: Diary · Worksheets · Show and Tell 원고 마감이 내일! (주제 'Once Upon a Time', 1~3분) · 오늘 원에서 받은 교재와 11월 Sight Words 확인하기 · 이번 주 Spelling Test 5문항: leave / hide / puff up / \"This is a nice place for taking a nap.\" / \"Just then, a big bear came by.\" · 내일은 원복 입고 등원",
+  "note": "내일(12/2 수) 수요일은 보통 체육복 등원 (오늘 알림장에는 '내일은 원복' 문구가 함께 적혀 있어 확인 필요) · Show and Tell 원고 제출 완료 (수정 원고 12/4 금 배부 예정) · 이번 주 Spelling Test 5문항: leave / hide / puff up / \"This is a nice place for taking a nap.\" / \"Just then, a big bear came by.\"",
   "prep": {
-    "tue": [
-      "Diary · Worksheets 챙겨 가기"
+    "wed": [
+      "체육복 입고 가기 (알림장 원복 표기 확인)"
     ]
   }
 }
