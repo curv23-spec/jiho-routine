@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T18:00:00+09:00",
-  "date": "2026-12-01",
-  "dateLabel": "12월 1일(화)",
+  "updatedAt": "2026-12-02T18:00:00+09:00",
+  "date": "2026-12-02",
+  "dateLabel": "12월 2일(수)",
   "kidsnote": [
     {
       "id": "kn_poly_books",
@@ -24,10 +24,10 @@
       "scope": "weekend"
     }
   ],
-  "note": "내일(12/2 수) 수요일은 보통 체육복 등원 (오늘 알림장에는 '내일은 원복' 문구가 함께 적혀 있어 확인 필요) · Show and Tell 원고 제출 완료 (수정 원고 12/4 금 배부 예정) · 이번 주 Spelling Test 5문항: leave / hide / puff up / \"This is a nice place for taking a nap.\" / \"Just then, a big bear came by.\"",
+  "note": "내일(12/3 목) 원복 등원 · 약 복용 시 투약의뢰서 작성 필요 · 17:00 로봇파워교실 첫 수업 (교구대여료 3만원) · 이번 주 Spelling Test 5문항: leave / hide / puff up / \"This is a nice place for taking a nap.\" / \"Just then, a big bear came by.\"",
   "prep": {
-    "wed": [
-      "체육복 입고 가기 (알림장 원복 표기 확인)"
+    "thu": [
+      "원복 입고 가기"
     ]
   }
 }
