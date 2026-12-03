@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T18:00:00+09:00",
-  "date": "2026-12-02",
-  "dateLabel": "12월 2일(수)",
+  "updatedAt": "2026-12-03T17:56:00+09:00",
+  "date": "2026-12-03",
+  "dateLabel": "12월 3일(목)",
   "kidsnote": [
     {
       "id": "kn_poly_books",
@@ -10,7 +10,7 @@
     },
     {
       "id": "kn_epoly_u2l7",
-      "text": "e-POLY English Unit 2 Lesson 7 : Words to Know",
+      "text": "e-POLY 오늘의 레슨 (English Unit 2 Lesson 7 Reading Check)",
       "scope": "daily"
     },
     {
@@ -24,10 +24,10 @@
       "scope": "weekend"
     }
   ],
-  "note": "내일(12/3 목) 원복 등원 · 약 복용 시 투약의뢰서 작성 필요 · 17:00 로봇파워교실 첫 수업 (교구대여료 3만원) · 이번 주 Spelling Test 5문항: leave / hide / puff up / \"This is a nice place for taking a nap.\" / \"Just then, a big bear came by.\"",
+  "note": "내일(12/4 금) 자유복 등원 · 12/4(금) 내년 재원 설문 마감 · 12/4(금) Show and Tell 수정 원고 배부 · 12/10(목) Open Class(10:30~11:10) · 12/22(화) Show and Tell",
   "prep": {
-    "thu": [
-      "원복 입고 가기"
+    "fri": [
+      "자유복 입고 가기"
     ]
   }
 }
