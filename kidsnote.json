@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:01:00+09:00",
+  "updatedAt": "2026-12-05T17:58:00+09:00",
   "date": "2026-12-04",
   "dateLabel": "12월 4일(금)",
   "kidsnote": [
@@ -10,8 +10,13 @@
     },
     {
       "id": "kn_epoly_u2l7",
-      "text": "e-POLY English Unit 2 Lesson 7 복습",
+      "text": "e-POLY English Unit 2 Lesson 7 (Words to Know ~ Reading Check) 복습",
       "scope": "daily"
+    },
+    {
+      "id": "kn_picture_diary",
+      "text": "Picture Diary & Worksheet (금요일 배부 · 월요일 제출)",
+      "scope": "weekend"
     },
     {
       "id": "kn_epoly_phonics",
@@ -24,12 +29,12 @@
       "scope": "weekend"
     }
   ],
-  "note": "12/4(금) 알림장은 18시 기준 미게시 · 오늘(12/4) 재원 설문 마감 & Show and Tell 수정 원고 배부 예정일 · 월요일(12/7) 체육복 등원(세척한 양치컵·실내화, 주말 숙제 확인) · 12/10(목) Open Class(10:30~11:10) · 12/22(화) Show and Tell · 12/24(목) Christmas Day(초록/빨강 옷, 수저통·물통)",
+  "note": "월요일(12/7) 체육복 입고 등원 · 세척한 양치컵·실내화 지참 · Picture Diary & Worksheet와 e-POLY 주말 숙제 확인 · 다음 주 Spelling Test: crop · change · pole + 문장 2개 · 12/10(목) Open Class 10:30~11:10(끝나고 ECP7 간담회) · 12/22(화) SR Test & Show and Tell · 12/23(수) Monthly Progress(e-POLY English U2 Lesson 7~8 / Phonics Week 14~16, 교재 Test Range) · 12/24(목) Christmas Day(초록/빨강 옷, 수저통·물통) · 12/28(월)~12/31(목) Winter Vacation",
   "prep": {
     "mon": [
       "체육복 입고 가기",
       "세척한 양치컵·실내화",
-      "주말 숙제(e-POLY Phonics/Action Time Week 14)"
+      "주말 숙제(Picture Diary & Worksheet, e-POLY Phonics/Action Time Week 14)"
     ]
   }
 }
