@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T18:00:00+09:00",
-  "date": "2026-12-09",
-  "dateLabel": "12월 9일(수)",
+  "updatedAt": "2026-12-10T18:00:00+09:00",
+  "date": "2026-12-10",
+  "dateLabel": "12월 10일(목)",
   "kidsnote": [
     {
       "id": "kn_poly_books",
@@ -10,7 +10,7 @@
     },
     {
       "id": "kn_epoly_u2l7",
-      "text": "e-POLY English Unit 2 Lesson 7 : Grammar Check",
+      "text": "e-POLY English Unit 2 Lesson 7 : Word Booster",
       "scope": "daily"
     },
     {
@@ -29,11 +29,10 @@
       "scope": "weekend"
     }
   ],
-  "note": "내일(12/10 목) 원복(동복) 입고 등원 · 10:30~11:10 Open Class(Gym) 후 다음 학년 간담회 · Wonders 교재 오늘 받음 · 이번 주 Spelling Test 5문항: crop / change / pole + 문장 2개(대문자·띄어쓰기·문장부호 지키기) · 12/22(화) SR Test & Show and Tell · 12/23(수) Monthly Progress(e-POLY English U2 Lesson 7·8 / Phonics Week 14~16, 교재 Test Range) · 12/24(목) Christmas Event(초록·빨강 옷, 수저통·물통, 크리스마스 액세서리 가능) · 12/28(월)~12/31(목) Winter Vacation",
+  "note": "내일(12/11 금) 자유복 입고 등원 · 내일 Spelling Test 5문항: crop / change / pole + 문장 2개(대문자·띄어쓰기·문장부호 지키기) · 12/18(금)까지 1-2월 ECP6 오후특강 신청(공지 링크, 반별 선착순·두 달분 일괄 결제) · 12/22(화) SR Test & Show and Tell · 12/23(수) Monthly Progress(e-POLY English U2 Lesson 7·8 / Phonics Week 14~16, 교재 Test Range) · 12/24(목) Christmas Event(초록·빨강 옷, 수저통·물통, 크리스마스 액세서리 가능) · 12/25(금) 크리스마스 휴원 · 12/28(월)~12/31(목) Winter Vacation",
   "prep": {
-    "thu": [
-      "원복(동복) 입고 가기",
-      "Open Class 10:30~11:10 · Gym (도서관에서 대기)"
+    "fri": [
+      "자유복 입고 가기"
     ]
   }
 }
