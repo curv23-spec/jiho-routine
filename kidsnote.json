@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T17:55:00+09:00",
-  "date": "2026-12-11",
-  "dateLabel": "12월 11일(금)",
+  "updatedAt": "2026-12-14T17:50:00+09:00",
+  "date": "2026-12-14",
+  "dateLabel": "12월 14일(월)",
   "kidsnote": [
     {
       "id": "kn_poly_books",
@@ -9,26 +9,26 @@
       "scope": "weekday"
     },
     {
-      "id": "kn_epoly_u2l7",
-      "text": "e-POLY English Unit 2 Lesson 7 : Word Check ~ Word Booster 복습",
+      "id": "kn_epoly_u2l8",
+      "text": "e-POLY English Unit 2 Lesson 8 : Words to Know",
       "scope": "daily"
     },
     {
       "id": "kn_epoly_phonics",
-      "text": "주말까지 e-POLY Phonics Week 15",
+      "text": "주말까지 e-POLY Phonics Week 16",
       "scope": "weekend"
     },
     {
       "id": "kn_epoly_action",
-      "text": "주말까지 e-POLY Action Time Week 15",
+      "text": "주말까지 e-POLY Action Time Week 16",
       "scope": "weekend"
     }
   ],
-  "note": "월요일(12/14) 체육복 입고 등원 · 다음 주 Spelling Test: dough / for sale / yet + 문장 2개(대문자·띄어쓰기·문장부호 지키기) · 이번 주 Reading Booster(Wonders p.50~65)는 오늘 Word Check~Word Booster 복습에 포함 · 12/18(금)까지 1-2월 ECP6 오후특강 신청(공지 링크, 반별 선착순·두 달분 일괄 결제, 20일 이후 변경·취소 시 교재교구비 환불 불가) · Christmas Cards from the Heart 참여(디자인·크기 자유, 제출 카드 캠퍼스 전시·참가자 뱃지) · 12/22(화) SR Test & Show and Tell(지호 발표자, 1~3분 영어·POLY GYM 촬영) · 12/23(수) Monthly Progress(e-POLY English U2 Lesson 7·8 / Phonics Week 14~16, 교재 Test Range) · 12/24(목) Christmas Event(초록·빨강 옷, 수저통·물통, 크리스마스 액세서리 가능) · 12/25(금) 크리스마스 휴원 · 12/28(월)~12/31(목) Winter Vacation",
+  "note": "화요일(12/15) 원복 입고 등원 · Christmas Cards from the Heart 내일(12/15)까지 제출 · 2027년 1월 수강료 납부 12/15(화)~12/23(수) · 이번 주 Spelling Test: dough / for sale / yet + 문장 2개 · 12/18(금)까지 1-2월 오후특강 신청 · 12/22(화) SR Test & Show and Tell · 12/23(수) Monthly Progress(English U2 Lesson 7·8 / Phonics Week 14~16) · 12/24(목) Christmas Event(초록·빨강 옷) · 12/28(월)~12/31(목) Winter Vacation · 1/1(금) 신정 휴원",
   "prep": {
-    "mon": [
-      "체육복 입고 가기",
-      "주말 숙제(e-POLY Phonics·Action Time Week 15) 확인해 가기"
+    "tue": [
+      "원복 입고 가기",
+      "Christmas Cards from the Heart 카드 제출(마감: 내일)"
     ]
   }
 }
