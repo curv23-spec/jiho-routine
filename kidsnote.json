@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T17:50:00+09:00",
-  "date": "2026-12-14",
-  "dateLabel": "12월 14일(월)",
+  "updatedAt": "2026-12-15T17:54:00+09:00",
+  "date": "2026-12-15",
+  "dateLabel": "12월 15일(화)",
   "kidsnote": [
     {
       "id": "kn_poly_books",
@@ -10,7 +10,7 @@
     },
     {
       "id": "kn_epoly_u2l8",
-      "text": "e-POLY English Unit 2 Lesson 8 : Words to Know",
+      "text": "e-POLY English Unit 2 Lesson 8 : Word Blast",
       "scope": "daily"
     },
     {
@@ -24,11 +24,10 @@
       "scope": "weekend"
     }
   ],
-  "note": "화요일(12/15) 원복 입고 등원 · Christmas Cards from the Heart 내일(12/15)까지 제출 · 2027년 1월 수강료 납부 12/15(화)~12/23(수) · 이번 주 Spelling Test: dough / for sale / yet + 문장 2개 · 12/18(금)까지 1-2월 오후특강 신청 · 12/22(화) SR Test & Show and Tell · 12/23(수) Monthly Progress(English U2 Lesson 7·8 / Phonics Week 14~16) · 12/24(목) Christmas Event(초록·빨강 옷) · 12/28(월)~12/31(목) Winter Vacation · 1/1(금) 신정 휴원",
+  "note": "이번 주 Spelling Test: dough / for sale / yet + 문장 2개(대문자·띄어쓰기·문장부호 지킬 것) · 12/17(목) Birthday Party · 12/18(금)까지 1~2월 오후 특강 신청 · 12/22(화) 10:30 SR Test & Show and Tell · 12/23(수) Monthly Progress(English U2 Lesson 7·8 / Phonics Week 14~16) · 12/24(목) Christmas Event(초록·빨강 옷) · 12/28(월)~1/1(금) Winter Vacation · 2027년 1월 수강료 납부 12/15(화)~12/23(수)",
   "prep": {
-    "tue": [
-      "원복 입고 가기",
-      "Christmas Cards from the Heart 카드 제출(마감: 내일)"
+    "wed": [
+      "체육복 입고 등원"
     ]
   }
 }
