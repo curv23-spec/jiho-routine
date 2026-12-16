@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T17:54:00+09:00",
-  "date": "2026-12-15",
-  "dateLabel": "12월 15일(화)",
+  "updatedAt": "2026-12-16T17:53:00+09:00",
+  "date": "2026-12-16",
+  "dateLabel": "12월 16일(수)",
   "kidsnote": [
     {
       "id": "kn_poly_books",
@@ -10,7 +10,7 @@
     },
     {
       "id": "kn_epoly_u2l8",
-      "text": "e-POLY English Unit 2 Lesson 8 : Word Blast",
+      "text": "e-POLY English Unit 2 Lesson 8 : Reading e-Book",
       "scope": "daily"
     },
     {
@@ -24,10 +24,11 @@
       "scope": "weekend"
     }
   ],
-  "note": "이번 주 Spelling Test: dough / for sale / yet + 문장 2개(대문자·띄어쓰기·문장부호 지킬 것) · 12/17(목) Birthday Party · 12/18(금)까지 1~2월 오후 특강 신청 · 12/22(화) 10:30 SR Test & Show and Tell · 12/23(수) Monthly Progress(English U2 Lesson 7·8 / Phonics Week 14~16) · 12/24(목) Christmas Event(초록·빨강 옷) · 12/28(월)~1/1(금) Winter Vacation · 2027년 1월 수강료 납부 12/15(화)~12/23(수)",
+  "note": "이번 주 Spelling Test: dough / for sale / yet + 문장 2개(대문자·띄어쓰기·문장부호 지킬 것) · 12/17(목) Birthday Party(축하 선물·카드) · 12/18(금)까지 1~2월 오후 특강 신청 · 12/22(화) 10:30 SR Test & Show and Tell · 12/23(수) Monthly Progress(English U2 Lesson 7·8 / Phonics Week 14~16) · 12/24(목) Christmas Event(초록·빨강 옷, 크리스마스 액세서리 가능) · 12/25(금) 휴원 · 12/28(월)~1/1(금) Winter Vacation · 2027년 1월 수강료 납부 12/15(화)~12/23(수)",
   "prep": {
-    "wed": [
-      "체육복 입고 등원"
+    "thu": [
+      "원복 입고 등원",
+      "생일파티 축하 선물·카드 준비"
     ]
   }
 }
