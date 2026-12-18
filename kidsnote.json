@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T17:55:00+09:00",
-  "date": "2026-12-17",
-  "dateLabel": "12월 17일(목)",
+  "updatedAt": "2026-12-18T17:53:00+09:00",
+  "date": "2026-12-18",
+  "dateLabel": "12월 18일(금)",
   "kidsnote": [
     {
       "id": "kn_poly_books",
@@ -10,30 +10,31 @@
     },
     {
       "id": "kn_epoly_u2l8",
-      "text": "e-POLY English Unit 2 Lesson 8 (Reading Check)",
-      "scope": "daily"
-    },
-    {
-      "id": "kn_spelling",
-      "text": "내일 Spelling Test 연습 (dough, for sale, yet + 문장 2개, 대문자·띄어쓰기·문장부호 주의)",
+      "text": "e-POLY English Unit 2 Lesson 8 : Words to Know ~ Reading Check 복습",
       "scope": "daily"
     },
     {
       "id": "kn_epoly_phonics",
-      "text": "주말까지 e-POLY Phonics Week 16",
+      "text": "주말까지 e-POLY Phonics - Week 16",
       "scope": "weekend"
     },
     {
       "id": "kn_epoly_action",
-      "text": "주말까지 e-POLY Action Time Week 16",
+      "text": "주말까지 e-POLY Action Time - Week 16",
+      "scope": "weekend"
+    },
+    {
+      "id": "kn_unit3_review",
+      "text": "주말까지 Monthly Progress 대비 Phonics·Wonders Unit 3 교재 복습",
       "scope": "weekend"
     }
   ],
-  "note": "12/18(금) 오후특강 신청 마감 · 12/22(화) SR Test & Show and Tell · 12/23(수) Monthly Progress(Unit 2 Lesson 7·8, Phonics Week 14~16) & 1월 수강료 마감 · 12/24(목) 크리스마스 행사(초록/빨강 옷) · 12/25(금) 휴원",
+  "note": "Potato Plant 물 담아 가정 보관하며 싹 관찰하기 · 다음 주 Spelling Test: chop / fluff / special + 문장 2개('I have a splendid tail.' / 'I sleep with a thick blanket to stay warm.', 대문자·띄어쓰기·문장부호 필수) · 12/22(화) SR Test & Show and Tell · 12/23(수) Monthly Progress · 12/24(목) 크리스마스 행사(초록·빨강 옷, 액세서리 가능) · 12/28(월)~12/31(목) 겨울방학 · 1/1(금) 휴원",
   "prep": {
-    "fri": [
-      "자유복 입고 등원",
-      "가방에 여분 마스크 챙기기(세척 주간)"
+    "mon": [
+      "체육복 입고 등원",
+      "세척한 양치도구(양치컵·칫솔) 다시 보내기 · 칫솔 교체 시기 확인",
+      "복습한 Phonics · Wonders Unit 3 교재 꼭 다시 보내기"
     ]
   }
 }
