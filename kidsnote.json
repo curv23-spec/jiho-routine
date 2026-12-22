@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T17:50:00+09:00",
-  "date": "2026-12-21",
-  "dateLabel": "12월 21일(월)",
+  "updatedAt": "2026-12-22T17:50:00+09:00",
+  "date": "2026-12-22",
+  "dateLabel": "12월 22일(화)",
   "kidsnote": [
     {
       "id": "kn_poly_books",
@@ -10,7 +10,7 @@
     },
     {
       "id": "kn_epoly_u2l8",
-      "text": "e-POLY English Unit 2 Lesson 8 : Word Check",
+      "text": "e-POLY English Unit 2 Lesson 8 : Grammar Check",
       "scope": "daily"
     },
     {
@@ -24,11 +24,11 @@
       "scope": "weekend"
     }
   ],
-  "note": "12/22(화) SR Test & Show and Tell 발표(좋은 컨디션으로 등원) · 12/23(수) Spelling Test(chop / fluff / special + 문장 2개: 'I have a splendid tail.' / 'I sleep with a thick blanket to stay warm.', 대문자·띄어쓰기·문장부호 필수, 크리스마스 휴원·행사로 수요일 실시) · 12/23(수) Monthly Progress(e-POLY English Unit 2 Lesson 7·8 / Phonics Week 14~16 및 Test Range 복습) · 2027년 1월 수강료 납부 마감 12/15(화)~12/23(수) · 12/24(목) Christmas Event(초록·빨강 옷, 크리스마스 액세서리 착용 가능) · 12/25(금) 휴원 · 12/28(월)~12/31(목) 겨울방학 · 1/1(금) 신정 휴원",
+  "note": "12/23(수) Monthly Progress(e-POLY English Unit 2 Lesson 7·8 / Phonics Week 14~16 복습, 9:20 리뷰 시작) · 12/23(수) Spelling Test(chop / fluff / special + 문장 2개: 'I have a splendid tail.' / 'I sleep with a thick blanket to stay warm.', 대문자·띄어쓰기·문장부호 필수) · 12/23(수) 도서 10권 대여 예정(목·금 대여 불가) · 2027년 1월 수강료 납부 마감 12/23(수) · 12/24(목) Christmas Event(초록·빨강 옷, 크리스마스 액세서리 가능, 수저통·물통) · 12/25(금) 휴원 · 12/28(월)~12/31(목) 겨울방학 · 1/1(금) 신정 휴원 · Show and Tell 발표 영상 키즈노트 업로드 완료",
   "prep": {
-    "tue": [
-      "원복 입고 등원",
-      "복습용 Phonics · Wonders Unit 3 교재 내일까지 필수 지참",
+    "wed": [
+      "체육복 입고 등원",
+      "오전 9시 20분 리뷰 시작 (개인 등원 시 일찍 출발)",
       "가방에 여분 마스크 3개 이상 챙기기"
     ]
   }
