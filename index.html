@@ -740,7 +740,7 @@ body.locked{overflow:hidden;}
       </div>
 
       <div class="hw-group">
-        <h3><span>눈높이 수학 <span class="hint" id="mathCount">0/4장</span></span>
+        <h3><span>눈높이 수학 <span class="hint" id="mathCount">0/3장</span></span>
           <button class="quick-all" id="mathAll" data-act="page-all" data-sub="math">4장 모두 완료</button></h3>
         <div class="pages" id="mathPages"></div>
         <p class="pg-note" id="mathNote"></p>
@@ -1821,11 +1821,7 @@ function yesterdayKey(){
 }
 
 function pageTarget(sub){
-  if(sub==='kor') return {tiles:3, need:3, five:false, fixed:true};  /* 국어: 하루 3장 */
-  var y=state.days[yesterdayKey()];
-  var ym=(y && y[sub] && typeof y[sub]==='object')?y[sub]:null;
-  var five=!!ym && countPages(ym)===3;
-  return five ? {tiles:5, need:5, five:true} : {tiles:4, need:3, five:false};
+  return {tiles:3, need:3, five:false, fixed:true};  /* 국어·수학: 하루 3장 */
 }
 
 function hwStats(){
@@ -1881,7 +1877,7 @@ function renderPagesGroup(sub,map){
   var cls='pg-note', msg;
   if(tg.fixed){
     if(n>=tg.need){ msg=tg.need+'장 완료! 최고예요.'; cls+=' ok'; }
-    else { msg='국어는 하루에 '+tg.need+'장이에요.'; }
+    else { msg=(sub==='kor'?'국어는':'수학은')+' 하루에 '+tg.need+'장이에요.'; }
   } else if(tg.five){
     if(n>=5){ msg='5장 완료! 약속을 지켰어요.'; cls+=' ok'; }
     else { msg='어제 3장만 해서 오늘은 5장을 모두 해야 완료예요.'; cls+=' warn'; }
