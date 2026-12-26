@@ -229,6 +229,7 @@ svg{display:block;}
 /* ---------- reward ---------- */
 /* ---------- badges ---------- */
 .pages.three{grid-template-columns:repeat(3,1fr);}
+.pages.two{grid-template-columns:repeat(2,1fr);}
 .badge-box{margin-top:14px;border-top:2px dashed #F1EDE1;padding-top:12px;}
 .badge-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:17px;font-weight:900;}
 .stamp-dots{display:flex;align-items:center;gap:7px;margin:8px 0 2px;font-size:14px;font-weight:800;color:var(--ink2);flex-wrap:wrap;}
@@ -740,7 +741,7 @@ body.locked{overflow:hidden;}
       </div>
 
       <div class="hw-group">
-        <h3><span>눈높이 수학 <span class="hint" id="mathCount">0/3장</span></span>
+        <h3><span>눈높이 수학 <span class="hint" id="mathCount">0/2장</span></span>
           <button class="quick-all" id="mathAll" data-act="page-all" data-sub="math">4장 모두 완료</button></h3>
         <div class="pages" id="mathPages"></div>
         <p class="pg-note" id="mathNote"></p>
@@ -1821,7 +1822,8 @@ function yesterdayKey(){
 }
 
 function pageTarget(sub){
-  return {tiles:3, need:3, five:false, fixed:true};  /* 국어·수학: 하루 3장 */
+  var n=(sub==='math')?2:3;   /* 국어: 하루 3장, 수학: 하루 2장 */
+  return {tiles:n, need:n, five:false, fixed:true};
 }
 
 function hwStats(){
@@ -1869,7 +1871,7 @@ function renderPagesGroup(sub,map){
   var tg=pageTarget(sub);
   var n=countPages(map);
   var box=qs('#'+sub+'Pages');
-  box.className='pages'+(tg.five?' five':'')+(tg.tiles===3?' three':'');
+  box.className='pages'+(tg.five?' five':'')+(tg.tiles===3?' three':'')+(tg.tiles===2?' two':'');
   box.innerHTML=pagesHtml(sub,map,tg);
   qs('#'+sub+'Count').textContent=n+'/'+tg.tiles+'장';
   qs('#'+sub+'All').textContent=tg.tiles+'장 모두 완료';
