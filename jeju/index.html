@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="제주여행">
+<meta name="theme-color" content="#0e7c86">
+<title>제주 가족여행 12/27~12/29</title>
+<style>
+  :root{
+    --bg:#f4f7f7; --card:#ffffff; --ink:#15262a; --sub:#5d6f73; --line:#e1e8e9;
+    --brand:#0e7c86; --brand-soft:#e3f3f4; --accent:#f08a24; --accent-soft:#fff1e3;
+    --done:#a9b6b8; --naver:#03c75a;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f1719; --card:#172226; --ink:#e8f0f1; --sub:#9db0b4; --line:#26363a;
+      --brand:#3fb6c0; --brand-soft:#173a3e; --accent:#ffa24d; --accent-soft:#3a2a1a; --done:#55666a; }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  body{padding:calc(env(safe-area-inset-top) + 12px) 14px calc(env(safe-area-inset-bottom) + 40px)}
+  .wrap{max-width:560px;margin:0 auto}
+  header{display:flex;align-items:baseline;justify-content:space-between;margin:2px 2px 12px}
+  header h1{font-size:18px;margin:0;letter-spacing:-.3px}
+  #clock{font-size:14px;color:var(--sub);font-variant-numeric:tabular-nums}
+  .card{background:var(--card);border-radius:18px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.05);margin-bottom:12px}
+  .label{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin-bottom:8px}
+  .now .label{background:var(--brand);color:#fff}
+  .next .label{background:var(--accent-soft);color:var(--accent)}
+  .now .title{font-size:24px;font-weight:800;line-height:1.3;letter-spacing:-.5px}
+  .next .title{font-size:18px;font-weight:700;line-height:1.35}
+  .time{font-size:14px;color:var(--sub);margin-top:4px;font-variant-numeric:tabular-nums}
+  .note{font-size:14px;color:var(--ink);opacity:.85;margin-top:10px;line-height:1.5}
+  .place{font-size:14px;color:var(--sub);margin-top:6px}
+  .bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:12px}
+  .bar>i{display:block;height:100%;background:var(--brand);width:0;transition:width .6s}
+  .remain{font-size:13px;color:var(--brand);font-weight:700;margin-top:6px}
+  .btns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+  .btn{flex:1 1 auto;display:flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;
+    font-weight:700;font-size:15px;border-radius:12px;padding:13px 12px;min-height:48px}
+  .btn.naver{background:var(--naver);color:#fff}
+  .btn.ghost{background:var(--brand-soft);color:var(--brand)}
+  .btn.small{flex:0 0 auto;font-size:13px;padding:10px 12px;min-height:40px}
+  .btn svg{width:18px;height:18px}
+  .tabs{display:flex;gap:6px;margin:18px 0 10px;position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0}
+  .tab{flex:1;border:0;border-radius:12px;padding:10px 4px;font-size:14px;font-weight:700;
+    background:var(--card);color:var(--sub);cursor:pointer}
+  .tab.on{background:var(--ink);color:var(--card)}
+  .tl{list-style:none;margin:0;padding:0}
+  .tl li{display:flex;gap:12px;padding:12px 4px;border-bottom:1px solid var(--line);align-items:flex-start}
+  .tl li:last-child{border-bottom:0}
+  .tl .t{width:50px;flex:0 0 50px;font-weight:700;font-size:14px;font-variant-numeric:tabular-nums;padding-top:1px}
+  .tl .b{flex:1;min-width:0}
+  .tl .n{font-size:15px;font-weight:600;line-height:1.4}
+  .tl .m{font-size:13px;color:var(--sub);margin-top:3px;line-height:1.45}
+  .tl .go{flex:0 0 auto;text-decoration:none;font-size:12px;font-weight:700;color:var(--naver);
+    border:1.5px solid var(--naver);border-radius:9px;padding:6px 8px;margin-top:-2px}
+  .tl li.past .t,.tl li.past .n{color:var(--done)}
+  .tl li.past .m{opacity:.6}
+  .tl li.cur{background:var(--brand-soft);border-radius:12px;border-bottom-color:transparent}
+  .tl li.cur .t,.tl li.cur .n{color:var(--brand)}
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:6px;margin-left:4px;vertical-align:1px}
+  .tag.rsv{background:var(--accent-soft);color:var(--accent)}
+  .tag.wife{background:#fde7ef;color:#d6336c}
+  @media (prefers-color-scheme: dark){ .tag.wife{background:#3d1f2a;color:#ff8fb1} }
+  .info h2{font-size:16px;margin:0 0 10px}
+  .info dl{margin:0;display:grid;grid-template-columns:88px 1fr;gap:8px 10px;font-size:14px}
+  .info dt{color:var(--sub)}
+  .info dd{margin:0;line-height:1.45}
+  .info a{color:var(--brand);font-weight:700}
+  .foot{font-size:12px;color:var(--sub);text-align:center;margin-top:16px;line-height:1.6}
+  .sim{background:var(--accent);color:#fff;font-size:12px;font-weight:700;text-align:center;border-radius:10px;padding:6px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🍊 제주 가족여행</h1>
+    <div id="clock"></div>
+  </header>
+  <div id="simBanner"></div>
+
+  <section class="card now" id="nowCard"></section>
+  <section class="card next" id="nextCard"></section>
+
+  <div class="tabs" id="tabs"></div>
+  <section class="card" style="padding:6px 10px"><ul class="tl" id="timeline"></ul></section>
+
+  <section class="card info">
+    <h2>📌 꼭 필요한 정보</h2>
+    <dl>
+      <dt>숙소</dt><dd>소노캄 제주 (표선)<br>체크인·체크아웃 13:00</dd>
+      <dt>항공</dt><dd>12/27 김포 11:45 → 제주 13:00<br>12/29 제주 16:35 → 김포 17:50</dd>
+      <dt>렌터카</dt><dd>프렌즈렌트카 · 코나 터보 2025<br>인수 12/27 13:30 · 반납 12/29 14:30<br>셔틀: 제주공항 5번 게이트 길 건너 오른쪽, 렌터카하우스 6구역 11번<br><a href="tel:0647427942">📞 064-742-7942</a> (08:00~19:00)</dd>
+      <dt>예약 완료</dt><dd>12/28 18:00 UMMM 저녁</dd>
+      <dt>전화</dt><dd>소농로드 <a href="tel:0647829106">064-782-9106</a></dd>
+    </dl>
+  </section>
+
+  <div class="foot">
+    시간에 맞춰 현재·다음 일정이 자동으로 바뀌어요 (한국시간 기준).<br>
+    네이버 지도 버튼을 누르면 해당 장소가 열리고, 거기서 <b>길찾기</b>를 누르면 지금 위치에서 출발하는 경로가 나와요.
+  </div>
+</div>
+
+<script>
+const APP = 'io.github.curv23spec.jeju';
+// 일정 데이터 (한국시간). map: 네이버 지도 검색어. 장소 이동 일정은 도착지를 map에 넣음.
+const PLAN = [
+  // ───── 1일차 ─────
+  {d:1,t:'09:00',title:'집 출발 → 김포공항',note:'자가용, 약 40~50분 (일요일 오전 올림픽대로 기준)',map:'김포국제공항 국내선 주차장',place:'김포공항 국내선'},
+  {d:1,t:'09:50',title:'김포공항 국내선 주차',note:'청사 앞 제1주차장이 주말 오전에 먼저 차요 → 만차면 제2주차장',map:'김포국제공항 국내선 제1주차장',place:'국내선 제1주차장'},
+  {d:1,t:'10:15',title:'수하물 위탁 · 보안검색',note:'연말 성수기라 여유 있게. 탑승은 보통 출발 20~30분 전 시작',map:'김포국제공항 국내선',place:'김포공항 국내선 청사'},
+  {d:1,t:'11:45',title:'✈️ 김포 → 제주 (기내에서 점심)',note:'13:00 제주 도착',map:null},
+  {d:1,t:'13:00',title:'제주공항 도착 → 렌터카 셔틀',note:'수하물 찾고 5번 게이트 길 건너 오른쪽, 렌터카하우스 6구역 11번에서 프렌즈렌트카 셔틀',map:'제주국제공항 렌터카하우스',place:'렌터카하우스 6구역 11번'},
+  {d:1,t:'13:30',title:'🚗 렌터카 인수 (프렌즈렌트카)',note:'코나 터보 2025. 카시트/부스터 확인, 차량 외관 사진 찍어두기',map:'제주시 서해안로 442-53',place:'제주시 서해안로 442-53'},
+  {d:1,t:'14:15',title:'리조트로 출발',note:'약 1시간',map:'소노캄 제주',place:'소노캄 제주 (표선)'},
+  {d:1,t:'15:15',title:'🏨 소노캄 제주 체크인',note:'패키지라 13시부터 입실 가능. 짐 풀고 잠깐 휴식',map:'소노캄 제주',place:'표선면 일주동로 6347-17'},
+  {d:1,t:'16:00',title:'해변 산책',note:'올레 4코스와 이어진 해변길. 해 지기 전에 (일몰 17:20 무렵), 방한 필수',map:'표선해수욕장',place:'리조트 앞 해변길'},
+  {d:1,t:'16:45',title:'🏊 리조트 실내수영장',note:'수영복·수영모 필수. 지호는 패키지 소인 이용권 무료',map:'소노캄 제주',place:'소노캄 제주'},
+  {d:1,t:'18:30',title:'🍽️ 저녁: 소담 한식당 (리조트 내)',note:'프리즘 혜택 (성인 2인 1회)',map:'소노캄 제주',place:'소노캄 제주'},
+  {d:1,t:'20:00',title:'휴식 · 내일 준비',note:'내일은 운전이 많은 날! 일찍 쉬기',map:null},
+
+  // ───── 2일차 ─────
+  {d:2,t:'08:00',title:'🍳 조식 뷔페 (셰프스키친)',note:'본관 5층, 07:00~10:30. 성인 2인 1회 혜택, 지호 무료',map:'소노캄 제주',place:'소노캄 제주'},
+  {d:2,t:'09:10',title:'출발 → 감귤농장',note:'약 20~25분. 오늘은 남원 → 구좌 → 성산 한 바퀴',map:'최남단체험감귤농장',place:'남원읍 남위남성로 164'},
+  {d:2,t:'09:35',title:'🍊 최남단체험감귤농장',note:'귤 1kg 따기 + 모노레일 19,900원. 흑돼지 먹이주기, 숲놀이터',map:'최남단체험감귤농장',place:'남원읍 남위남성로 164'},
+  {d:2,t:'11:00',title:'구좌 평대로 이동',note:'약 50분',map:'평대성게국수',place:'구좌읍 해맞이해안로 1172'},
+  {d:2,t:'12:00',title:'🍜 점심: 평대 성게국수',wife:true,note:'성게국수, 돌문어·톳 부침개(지호용). 해안도로 쪽 주차',map:'평대성게국수',place:'구좌읍 해맞이해안로 1172'},
+  {d:2,t:'13:20',title:'🥕 카페: 소농로드',wife:true,note:'토끼세트(당근주스+당근케이크), 당근 소르베. 유아의자 있음',map:'소농로드',place:'구좌읍 비자림로 2615'},
+  {d:2,t:'14:20',title:'성산으로 이동',note:'약 25분',map:'제주해양동물박물관',place:'성산읍 서성일로 689-21'},
+  {d:2,t:'14:45',title:'🐋 제주해양동물박물관',note:'고래상어·개복치 표본, 야외 놀이터. 어린이 8,000원 / 성인 10,000원',map:'제주해양동물박물관',place:'성산읍 서성일로 689-21'},
+  {d:2,t:'16:30',title:'🌅 시흥·종달 해안 산책',note:'일몰 17:20 무렵. 저녁 전 바다 보며 쉬어가기',map:'종달리 해안도로',place:'시흥리·종달리 해안'},
+  {d:2,t:'18:00',title:'🍽️ 저녁: UMMM(음)',rsv:true,note:'디너 8코스+디저트 59,000원. 주차 공간이 좁으니 현장에서 문의',map:'서귀포시 성산읍 시흥하동로57번길 35',place:'성산읍 시흥하동로57번길 35'},
+  {d:2,t:'20:00',title:'리조트로 복귀',note:'약 35분, 밤길 운전 조심',map:'소노캄 제주',place:'소노캄 제주'},
+  {d:2,t:'20:40',title:'휴식',note:'',map:null},
+
+  // ───── 3일차 ─────
+  {d:3,t:'08:00',title:'🍳 조식',note:'패키지 혜택은 1회라 오늘은 유료일 수 있어요',map:'소노캄 제주',place:'소노캄 제주'},
+  {d:3,t:'09:40',title:'출발 → 목장카페 밭디',note:'',map:'목장카페 밭디',place:'표선면 번영로 2486'},
+  {d:3,t:'10:00',title:'🐴 밭디 승마체험 + 카페',note:'승마 10분 25,000원. 말 먹이주기, 이색자전거',map:'목장카페 밭디',place:'표선면 번영로 2486'},
+  {d:3,t:'11:45',title:'🍽️ 점심: 한라산 아래 첫마을',note:'제주민속촌 안, 민속촌 주차장 이용',map:'한라산아래첫마을 제주민속촌점',place:'표선면 민속해안로 631-34'},
+  {d:3,t:'12:30',title:'리조트 복귀 · 짐 챙기기',note:'',map:'소노캄 제주',place:'소노캄 제주'},
+  {d:3,t:'13:00',title:'🏨 체크아웃',note:'',map:'소노캄 제주',place:'소노캄 제주'},
+  {d:3,t:'13:15',title:'렌터카 반납하러 출발',note:'약 1시간. 가는 길에 주유!',map:'제주시 서해안로 442-53',place:'프렌즈렌트카 (서해안로 442-53)'},
+  {d:3,t:'14:15',title:'🚗 렌터카 반납',note:'반납 14:30. 늦어지면 064-742-7942',map:'제주시 서해안로 442-53',place:'제주시 서해안로 442-53'},
+  {d:3,t:'14:45',title:'셔틀로 공항 이동',note:'',map:'제주국제공항',place:'제주국제공항'},
+  {d:3,t:'15:00',title:'탑승수속',note:'',map:'제주국제공항',place:'제주국제공항'},
+  {d:3,t:'16:35',title:'✈️ 제주 → 김포',note:'17:50 김포 도착',map:null},
+  {d:3,t:'17:50',title:'김포공항 도착 · 수하물 수령',note:'',map:'김포국제공항 국내선 주차장',place:'김포공항 국내선'},
+  {d:3,t:'18:20',title:'주차장 출차 → 집',note:'약 50~70분 (화요일 퇴근길)',map:null},
+  {d:3,t:'19:20',title:'🏠 집 도착 · 여행 끝!',note:'수고 많으셨어요',map:null,end:'2026-12-29T23:59'},
+];
+const DAYS = {1:{date:'2026-12-27',label:'12/27 (일)'},2:{date:'2026-12-28',label:'12/28 (월)'},3:{date:'2026-12-29',label:'12/29 (화)'}};
+
+// 시간 계산
+PLAN.forEach((p,i)=>{
+  p.start = new Date(`${DAYS[p.d].date}T${p.t}:00+09:00`).getTime();
+});
+PLAN.forEach((p,i)=>{
+  p.endT = p.end ? new Date(p.end+':00+09:00').getTime() : (PLAN[i+1] ? PLAN[i+1].start : p.start + 3600e3);
+});
+
+// ?t=2026-12-28T10:00 으로 시간 시뮬레이션 가능
+const qs = new URLSearchParams(location.search);
+let simOffset = 0;
+if (qs.get('t')) {
+  const s = new Date(qs.get('t') + (qs.get('t').length<=16?':00':'') + '+09:00').getTime();
+  if (!isNaN(s)) simOffset = s - Date.now();
+}
+const now = () => Date.now() + simOffset;
+
+const webMap = q => `https://map.naver.com/p/search/${encodeURIComponent(q)}`;
+const appMap = q => `nmap://search?query=${encodeURIComponent(q)}&appname=${APP}`;
+const kst = ms => new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).format(ms);
+const dur = ms => { const m = Math.max(0, Math.round(ms/60000)); if (m < 60) return `${m}분`; const h=Math.floor(m/60), r=m%60; if (h>=24){const d=Math.floor(h/24); return `${d}일 ${h%24}시간`;} return r?`${h}시간 ${r}분`:`${h}시간`; };
+const esc = s => String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pin = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>';
+
+function mapButtons(p){
+  if (!p || !p.map) return '';
+  return `<div class="btns">
+    <a class="btn naver" href="${webMap(p.map)}" target="_blank" rel="noopener">${pin} 네이버 지도로 가기</a>
+    <a class="btn ghost small" href="${appMap(p.map)}">앱으로 열기</a>
+  </div>`;
+}
+function tags(p){ return (p.rsv?'<span class="tag rsv">예약완료</span>':'') + (p.wife?'<span class="tag wife">♥ 와이프 픽</span>':''); }
+
+function currentIndex(t){
+  for (let i=0;i<PLAN.length;i++) if (t>=PLAN[i].start && t<PLAN[i].endT) return i;
+  return -1;
+}
+
+let selectedDay = null, lastCur = -2;
+
+function render(){
+  const t = now();
+  document.getElementById('clock').textContent = kst(t);
+  document.getElementById('simBanner').innerHTML = simOffset ? `<div class="sim">⏱ 시뮬레이션 시간으로 보는 중 (주소의 ?t= 제거하면 실제 시간)</div>` : '';
+  const ci = currentIndex(t);
+  const nowCard = document.getElementById('nowCard');
+  const nextCard = document.getElementById('nextCard');
+
+  if (t < PLAN[0].start){
+    const f = PLAN[0];
+    nowCard.innerHTML = `<span class="label">여행 전</span>
+      <div class="title">제주 여행까지 ${dur(f.start - t)} 남았어요</div>
+      <div class="note">짐·수영복·카시트 확인, 출발 전에 내비로 김포공항 소요시간 확인!</div>`;
+    nextCard.innerHTML = `<span class="label">첫 일정</span>
+      <div class="title">${esc(f.title)}</div>
+      <div class="time">${DAYS[f.d].label} ${f.t} · ${dur(f.start - t)} 후</div>${mapButtons(f)}`;
+  } else if (ci === -1){
+    nowCard.innerHTML = `<span class="label">여행 끝</span><div class="title">즐거운 제주 여행이었어요 🍊</div>`;
+    nextCard.style.display='none';
+  } else {
+    const c = PLAN[ci], n = PLAN[ci+1];
+    const pct = Math.min(100, (t-c.start)/(c.endT-c.start)*100);
+    nowCard.innerHTML = `<span class="label">지금 할 일</span>
+      <div class="title">${esc(c.title)} ${tags(c)}</div>
+      <div class="time">${DAYS[c.d].label} ${c.t}${n?` ~ ${n.t}`:''}</div>
+      ${c.place?`<div class="place">📍 ${esc(c.place)}</div>`:''}
+      ${c.note?`<div class="note">${esc(c.note)}</div>`:''}
+      ${n?`<div class="bar"><i style="width:${pct}%"></i></div><div class="remain">다음 일정까지 ${dur(n.start - t)}</div>`:''}
+      ${mapButtons(c)}`;
+    if (n){
+      nextCard.style.display='';
+      nextCard.innerHTML = `<span class="label">다음 일정 · ${dur(n.start - t)} 후</span>
+        <div class="title">${esc(n.title)} ${tags(n)}</div>
+        <div class="time">${n.d!==c.d?DAYS[n.d].label+' ':''}${n.t}${n.place?` · ${esc(n.place)}`:''}</div>
+        ${n.note?`<div class="note">${esc(n.note)}</div>`:''}
+        ${mapButtons(n)}`;
+    } else nextCard.style.display='none';
+  }
+
+  // 탭: 처음엔 오늘(또는 첫날/마지막날)
+  if (selectedDay === null){
+    const today = ci>=0 ? PLAN[ci].d : (t < PLAN[0].start ? 1 : 3);
+    selectedDay = today;
+  }
+  renderTabs(); renderTimeline(t, ci);
+  if (ci !== lastCur){ lastCur = ci; scrollToCur(); }
+}
+
+function renderTabs(){
+  document.getElementById('tabs').innerHTML = Object.entries(DAYS).map(([k,v])=>
+    `<button class="tab ${+k===selectedDay?'on':''}" data-d="${k}">${k}일차<br><small style="font-weight:500">${v.label}</small></button>`).join('');
+}
+document.getElementById('tabs').addEventListener('click', e=>{
+  const b = e.target.closest('.tab'); if (!b) return;
+  selectedDay = +b.dataset.d; render();
+});
+
+function renderTimeline(t, ci){
+  document.getElementById('timeline').innerHTML = PLAN.map((p,i)=>{
+    if (p.d !== selectedDay) return '';
+    const cls = i===ci ? 'cur' : (p.endT <= t ? 'past' : '');
+    return `<li class="${cls}" ${i===ci?'id="curItem"':''}>
+      <div class="t">${p.t}</div>
+      <div class="b"><div class="n">${esc(p.title)} ${tags(p)}</div>
+        ${(p.place||p.note)?`<div class="m">${p.place?'📍 '+esc(p.place):''}${p.place&&p.note?'<br>':''}${esc(p.note)}</div>`:''}</div>
+      ${p.map?`<a class="go" href="${webMap(p.map)}" target="_blank" rel="noopener">지도</a>`:''}
+    </li>`;
+  }).join('');
+}
+function scrollToCur(){
+  setTimeout(()=>{ const el = document.getElementById('curItem'); if (el && window.scrollY < 50) {/* 상단 카드 우선, 자동 스크롤 안 함 */} },50);
+}
+
+render();
+setInterval(render, 30000);
+document.addEventListener('visibilitychange', ()=>{ if (!document.hidden) render(); });
+</script>
+</body>
+</html>
